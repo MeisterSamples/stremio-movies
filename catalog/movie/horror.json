@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "tt13433802",
+      "type": "movie",
+      "name": "A Quiet Place: Day One",
+      "poster": "https://image.tmdb.org/t/p/w500/hU42CRk14JuPEdqZG3AWmagiPAP.jpg"
+    },
+    {
       "id": "tt0055830",
       "type": "movie",
       "name": "Carnival of Souls",
